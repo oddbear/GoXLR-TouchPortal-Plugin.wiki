@@ -41,6 +41,8 @@ TODO... write more about how to check for issues (more advanced):
 > |-|-|-|-|-|-|-|-|
 > | 681 | 41 | 115680 | 136012 | 0.80 | 33144 | 1 | GoXLR App
 
+[[images/tp-client-list.png]]
+
 5. Is the firewall wrongly configured?
 > See [Firewall Wiki page](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Setting-up-Firewall) <br />
 > Or test with Tooling (TODO: need to write a Wiki for this also). If the tooling `Windows.GUI.Tooling.GoXLR.Simulator` can connect, the issue is most likely with the `GoXLR App`.
