@@ -4,6 +4,7 @@ There are several ways of contacting the developer(s):
 > Great to get general tips on TouchPortal, also from other people in the community.
 
 2. [Discussions tab](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/discussions) on this github repository.
+> If the question is not related to TouchPortal, or you do not want to join the discord server, then this is a good place to start.
 
 3. [Issues tab](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/issues) on this github repository.
 > If you find a bug, or have a feature request. <br />
