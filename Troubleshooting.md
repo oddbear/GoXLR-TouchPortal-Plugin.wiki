@@ -47,8 +47,8 @@ You should se one (or more, if multiple is connected) client on the `GoXLR Multi
 [[images/tp-client-connected.png]] <br />
 Alternatively you can use one of these two stats to show statistics about the clients connected.
 
-[[images/goxlr-reconnect.png]] <br />
-If not connected, you can try the connect/reconnect button in the GoXLR App.
+[[images/goxlr-reconnect-arrow.png]] <br />
+If not connected, you can try the connect/reconnect _(secret)_ button in the GoXLR App.
 
 ### 5. Is the firewall wrongly configured?
 > See [Firewall Wiki page](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Setting-up-Firewall) <br />
