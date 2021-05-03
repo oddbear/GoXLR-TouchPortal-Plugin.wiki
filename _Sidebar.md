@@ -1,0 +1,5 @@
+* [Home](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki)
+* [Installation](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Install-plugin)
+  * [Setting up Firewall](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Setting-up-Firewall)
+  * [Troubleshooting](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Troubleshooting)
+* [Contact](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Contact)
