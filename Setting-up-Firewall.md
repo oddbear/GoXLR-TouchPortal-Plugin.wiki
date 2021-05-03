@@ -4,9 +4,11 @@ Check private and/or public, and press `Allow access`. It should be identified a
 
 ## Changing settings
 
-From the Start menu, open `Windows Defender Firewall with Advanced Security` or run `wf.msc` from `cmd.exe`.
+From the Start menu, open `Windows Defender Firewall with Advanced Security` or run `wf.msc` from `cmd.exe`. <br /> <br />
+[[images/windows-start-menu-firewall.png]]
 
-Go to `Inbound Rules` look for `goxlr.plugin.exe`, you can configure this as you want, or delete them and restart TouchPortal to get the `Windows Security Alert` again.
+Go to `Inbound Rules` look for `goxlr.plugin.exe`, you can configure this as you want, or delete them and restart TouchPortal to get the `Windows Security Alert` again. <br /> <br />
+[[images/firewall-goxlr-plugin-exe.png]]
 
 ## Local-host only (no opening in firewall needed)
 
