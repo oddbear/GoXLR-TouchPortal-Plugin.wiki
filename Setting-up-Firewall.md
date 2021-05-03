@@ -1,6 +1,10 @@
 ## First time
-When starting the GoXLR plugin the first time, you will get a firewall warning in a `Windows Security Alert` dialog.
-Check private and/or public, and press `Allow access`. It should be identified as `GoXLR.Plugin`.
+When starting the GoXLR plugin the first time, you will get a firewall warning in a `Windows Security Alert` dialog. <br />
+Check private and/or public, and press `Allow access`.
+
+It should be identified as `GoXLR.Plugin`.
+
+[[images/windows-firewall-allow-access.png]]
 
 ## Changing settings
 
