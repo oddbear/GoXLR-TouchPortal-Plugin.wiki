@@ -10,12 +10,6 @@ The simplest troubleshooting is to just do these steps in **this order**:
 4. Exit the GoXLR App
 5. Start the GoXLR App again
 
-***
-
-TODO... write more about how to check for issues (more advanced):
-
-***
-
 ## Advanced: Windows
 
 ### 1. Is dotnet installed correctly?
@@ -25,7 +19,7 @@ TODO... write more about how to check for issues (more advanced):
 
 ### 2. Is the plugin running?
 > In the Task Manager, you should have a process called `GoXLR.Plugin.exe` <br />
-> If it has `GoXLR.Worker.exe` you are running an really old version.
+> If it has `GoXLR.Worker.exe` you are running an *really old* version (uninstall it).
 
 ### 3. Is the port open?
 > From `PowerShell.exe` run the command `Get-Process -Id (Get-NetTCPConnection -LocalPort 6805).OwningProcess`. <br />
