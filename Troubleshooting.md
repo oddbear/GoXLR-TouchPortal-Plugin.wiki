@@ -41,7 +41,11 @@ TODO... write more about how to check for issues (more advanced):
 > |-|-|-|-|-|-|-|-|
 > | 681 | 41 | 115680 | 136012 | 0.80 | 33144 | 1 | GoXLR App
 
-[[images/tp-client-list.png]]
+[[images/tp-client-list.png]] <br />
+You should se one (or more, if multiple is connected) client on the `GoXLR Multiple -> <Action Name>` Client dropdown. <br />
+
+[[tp-client-connected.png]]
+Alternatively you can use one of these two stats to show statistics about the clients connected.
 
 5. Is the firewall wrongly configured?
 > See [Firewall Wiki page](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Setting-up-Firewall) <br />
