@@ -1,4 +1,4 @@
-There are two tools that has been made to make development simpler. <br />
+There are two tools that has been made to make development simpler _(Windows only)_. <br />
 These tools can be used by anyone to either simulate a GoXLR App, or simulate a plugin for the GoXLR App.
 
 You should be able to find the [download](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/releases) under the latest release.
@@ -13,5 +13,6 @@ Can simulate the plugin, by requesting changes to the GoXLR App (or simulator).<
 
 ### But why does this exist?
 * It helps for developers, also for other projects than this.
+* Debugging = plugin restarts... the GoXLR App does not like that.
 * Can be used for troubleshooting.
 * Nice tool to simulate things like multi PC setups.
