@@ -1,5 +1,6 @@
 Welcome to the GoXLR-TouchPortal-Plugin wiki!
 
+Navigation:
 * [Home](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki)
   * [Actions](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Actions)
   * [Events / States](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Events---States)
