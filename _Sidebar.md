@@ -1,5 +1,4 @@
 * [Home](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki)
-* TODO: Usage
   * [Actions](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Actions)
   * [Events / States](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Events---States)
 * [Installation](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Install-plugin)
