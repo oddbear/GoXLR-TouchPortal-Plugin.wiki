@@ -2,8 +2,10 @@ The plugin itself is only a translator between the StreamDeck Events and TouchPo
 
 ### Protocol
 
-The GoXLR protocol is quite simple, it does connect to a websocket on path `ws://<ipAddress>:6805/?GOXLRApp`, and sends simple json objects. <br />
+The GoXLR protocol is quite simple, it does connect to a websocket server on path `ws://<ipAddress>:6805/?GOXLRApp`, and sends simple json objects. <br />
 Almost everything is from the SDK, the only things that are GoXLR specific, is the action id's and payloads.
+
+Because the GoXLR connects to the server, you can have only one of them running on a single port. If you want more than one application to be connected, you will need a proxy/hub application to reroute to different ports _(ports not possible to change in the official plugin)_.
 
 ### Json Documents
 A good place to start is looking into the [Elgato StreamDeck SDK documentation](https://developer.elgato.com/documentation/stream-deck/sdk/events-received/). There you will find the documentation for the json documents.
