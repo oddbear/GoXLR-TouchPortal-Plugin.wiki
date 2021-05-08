@@ -1,6 +1,6 @@
 There are several ways of contacting the developer(s):
 
-1. The [TouchPortal Server](https://discord.com/invite/MgxQb8r), and navigate to the GoXLR Channel.
+1. The [TouchPortal Discord Server](https://discord.com/invite/MgxQb8r), and navigate to the GoXLR Channel.
 > Great to get general tips on TouchPortal, also from other people in the community.
 
 2. [Discussions tab](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/discussions) on this github repository.
