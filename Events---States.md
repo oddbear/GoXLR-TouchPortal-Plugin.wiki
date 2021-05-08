@@ -4,7 +4,7 @@ This event can be added to update a buttons text based on states (that might cha
 
 In the GoXLR plugin, there is two states:
 * `${value:oddbear.touchportal.goxlr.single.clients.state.connected}`
-> This shows the IP addresses / hostname of the clients connected.
+> This shows the IP addresses / hostname of the first client connected.
 * `${value:oddbear.touchportal.goxlr.multiple.clients.states.count}`
 > This shows the count of the number of devices connected.
 
