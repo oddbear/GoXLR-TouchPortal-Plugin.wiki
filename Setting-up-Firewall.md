@@ -30,8 +30,7 @@ Before:
   "Logging": {
     "LogLevel": {
       "Default": "Information",
-      "Microsoft": "Warning",
-      "Microsoft.Hosting.Lifetime": "Information"
+      "Microsoft": "Warning"
     }
   },
   "WebSocketServerSettings": {
@@ -51,8 +50,7 @@ After:
   "Logging": {
     "LogLevel": {
       "Default": "Information",
-      "Microsoft": "Warning",
-      "Microsoft.Hosting.Lifetime": "Information"
+      "Microsoft": "Warning"
     }
   },
   "WebSocketServerSettings": {
