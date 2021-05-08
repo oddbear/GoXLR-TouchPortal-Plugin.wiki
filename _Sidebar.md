@@ -5,5 +5,6 @@
   * [Setting up Firewall](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Setting-up-Firewall)
   * [Hotkeys/keyboard shortcuts](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Hotkeys)
 * [Troubleshooting](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Troubleshooting)
+  * TODO: Logging
   * [Tooling](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Tooling)
 * [Contact](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Contact)
