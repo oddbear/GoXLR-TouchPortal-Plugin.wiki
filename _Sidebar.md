@@ -4,6 +4,7 @@
 * [Installation](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Install-plugin)
   * [Setting up Firewall](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Setting-up-Firewall)
   * [Hotkeys/keyboard shortcuts](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Hotkeys)
+  * [Microphone Monitor](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Microphone-Monitor)
 * [Troubleshooting](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Troubleshooting)
   * [Logging](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Logging)
   * [Tooling](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Tooling)
