@@ -49,6 +49,9 @@ If not connected, you can try the connect/reconnect _(secret)_ button in the GoX
 > Or test with Tooling (TODO: need to write a Wiki for this also). <br />
 If the tooling `Windows.GUI.Tooling.GoXLR.Simulator` can connect, the issue is most likely with the `GoXLR App`.
 
+### 6. You get random dropouts?
+>See [local-host-only](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Setting-up-Firewall#local-host-only-no-opening-in-firewall-needed) configuration.
+
 ## Advanced: Mac OS X
 
 _Nothing here yet, tips and feedback is welcome._
