@@ -52,6 +52,15 @@ If the tooling `Windows.GUI.Tooling.GoXLR.Simulator` can connect, the issue is m
 ### 6. You get random dropouts?
 >See [local-host-only](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki/Setting-up-Firewall#local-host-only-no-opening-in-firewall-needed) configuration.
 
+### 7. Can't connect (remote connection)
+Try pinging your computer to see if you can find it on the network.
+You might need to open for ping:
+1. run `wf.msc` or go to the `advanced firewall`
+2. Select Inbound Rules
+3. Enable rule `File and Printer Sharing (Echo Request - ICMPv4-In)`
+
+You can try pinging from another machine, or using an application like [Ping Lite](https://apps.apple.com/us/app/network-ping-lite/id289967115) from your phone. If you cannot ping your computer, then you need to start looking for issues in your network. :(
+
 ## Advanced: Mac OS X
 
 _Nothing here yet, tips and feedback is welcome._
