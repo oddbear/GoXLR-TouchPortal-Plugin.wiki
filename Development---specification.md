@@ -20,7 +20,18 @@ A good place to start is looking into the [Elgato StreamDeck SDK documentation](
   "event":"propertyInspectorDidAppear"
 }
 ```
-#### Response
+#### Response (after 0.17)
+```json
+{
+  "action":"com.tchelicon.goxlr.profilechange",
+  "context":"string value",
+  "event":"sendToPropertyInspector",
+  "payload":{
+    "Profiles":["Default - Red", "Default - Teal Blue", "Default - Vaporwave"]
+  }
+}
+```
+#### Response (before 0.17)
 ```json
 {
   "action":"com.tchelicon.goXLR.ChangeProfile",
