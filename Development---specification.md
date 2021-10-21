@@ -212,7 +212,8 @@ Remember though, 1 is StateIsNotSet, and 0 is StateIsSet.
   "event":"willAppear"
 }
 ```
-Fallowed with a `getSettings`, `didReceiveSettings`, and `setState` event.
+Fallowed with a `getSettings`, `didReceiveSettings`, and `setState` event.<br />
+Warning: This seems to require the run of a `propertyInspectorDidAppear` before or after of the set context. Else the first result will always be `not set` state (second result will be correct).
 
 #### Unregister event:
 ```json
