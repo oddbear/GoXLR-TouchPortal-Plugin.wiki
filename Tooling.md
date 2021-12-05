@@ -2,7 +2,7 @@ There are two tools that has been made to make development simpler _(Windows onl
 These tools can be used by anyone to either simulate a GoXLR App, or simulate a plugin for the GoXLR App.
 
 You should be able to find the [download](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/releases) under the latest release.<br />
-The tools need [.NET Desktop Runtime 5.0.0](https://dotnet.microsoft.com/download/dotnet/5.0) or higher to work.
+The tools need [.NET 5.0 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/5.0/runtime) to work.
 
 ### GoXLR Simulator
 Can connect to a plugin, and logs the requests for route or profile change by TouchPortal.<br />
