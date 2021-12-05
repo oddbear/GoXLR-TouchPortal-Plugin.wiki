@@ -1,6 +1,6 @@
 ### Setup:
 
-Download latest .NET Runtime from (5.0.0 or higher) https://dotnet.microsoft.com/download
+Download latest .NET 5.0 Runtime from https://dotnet.microsoft.com/download/dotnet/5.0/runtime
 
 Download the latest tpp file from [releases](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/releases)
 
